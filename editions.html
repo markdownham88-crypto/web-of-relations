@@ -38,6 +38,16 @@ code{font:13.5px "JetBrains Mono",Menlo,monospace;background:rgba(255,255,255,.0
 ul{padding-left:20px;margin:0 0 14px}
 li{margin:4px 0}
 .note{border-left:4px solid var(--li);background:rgba(232,195,106,.07);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:16px}
+
+a.dg-link{cursor:pointer}
+a.dg-link rect{transition:filter .2s,stroke-width .2s}
+a.dg-link:hover rect,a.dg-link:focus rect{filter:brightness(1.6) drop-shadow(0 0 12px rgba(232,195,106,.7));stroke-width:3}
+.dg-hint{font:13px system-ui,sans-serif;color:#aeb8de;margin:8px 6px 2px}
+.dg-hint a{color:#e8c36a}
+a.tb-link{color:#e8ecff;text-decoration:none;border-bottom:1px dotted rgba(232,195,106,.5)}
+a.tb-link span{color:#e8c36a;opacity:0;transition:opacity .2s}
+a.tb-link:hover{color:#e8c36a}
+a.tb-link:hover span{opacity:1}
 footer{margin-top:60px;color:var(--dim);font:14px system-ui,sans-serif}
 </style>
 </head>
@@ -62,20 +72,20 @@ footer{margin-top:60px;color:var(--dim);font:14px system-ui,sans-serif}
 <div class="diagram"><svg viewBox="0 0 1000 380" role="img" aria-label="Diagram: the 2026 codex and the Library feed both editions; the Third Edition keeps them whole, the Atomic Edition dissolves them into atoms; links run both ways between the editions.">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa4cf"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8c36a"/></marker></defs>
 <g font-family="system-ui,sans-serif">
-<rect x="20" y="30" width="250" height="90" rx="12" fill="#14123a" stroke="#9b7bff"/><text x="145" y="64" text-anchor="middle" fill="#fff" font-weight="800" font-size="17">The 2026 codex</text><text x="145" y="88" text-anchor="middle" fill="#cfd7f7" font-size="13">codex-2026.html + Index.html</text><text x="145" y="106" text-anchor="middle" fill="#9aa4cf" font-size="12">Books I–VI + outside · kept untouched</text>
-<rect x="20" y="150" width="250" height="90" rx="12" fill="#0c1a2e" stroke="#7fe0a8"/><text x="145" y="184" text-anchor="middle" fill="#fff" font-weight="800" font-size="17">The Third Edition’s new Books</text><text x="145" y="208" text-anchor="middle" fill="#cfd7f7" font-size="13">VII–XIII · Coda · 57 instruments</text><text x="145" y="226" text-anchor="middle" fill="#9aa4cf" font-size="12">Flinn 2025 read into the web</text>
-<rect x="20" y="270" width="250" height="90" rx="12" fill="#2a1020" stroke="#ff5a3c"/><text x="145" y="304" text-anchor="middle" fill="#fff" font-weight="800" font-size="17">The Library</text><text x="145" y="328" text-anchor="middle" fill="#cfd7f7" font-size="13">six companion treatises</text><text x="145" y="346" text-anchor="middle" fill="#9aa4cf" font-size="12">complete, word for word</text>
+<a href="codex-2026.html" class="dg-link" aria-label="The 2026 codex as published"><title>The 2026 codex as published — click to open</title><rect x="20" y="30" width="250" height="90" rx="12" fill="#14123a" stroke="#9b7bff"/><text x="145" y="64" text-anchor="middle" fill="#fff" font-weight="800" font-size="17">The 2026 codex</text><text x="145" y="88" text-anchor="middle" fill="#cfd7f7" font-size="13">codex-2026.html + Index.html</text><text x="145" y="106" text-anchor="middle" fill="#9aa4cf" font-size="12">Books I–VI + outside · kept untouched</text></a>
+<a href="index.html#ed/dwb7" class="dg-link" aria-label="The Third Edition’s new Books, from Book VII"><title>The Third Edition’s new Books, from Book VII — click to open</title><rect x="20" y="150" width="250" height="90" rx="12" fill="#0c1a2e" stroke="#7fe0a8"/><text x="145" y="184" text-anchor="middle" fill="#fff" font-weight="800" font-size="17">The Third Edition’s new Books</text><text x="145" y="208" text-anchor="middle" fill="#cfd7f7" font-size="13">VII–XIII · Coda · 57 instruments</text><text x="145" y="226" text-anchor="middle" fill="#9aa4cf" font-size="12">Flinn 2025 read into the web</text></a>
+<a href="index.html#ed/dwb11" class="dg-link" aria-label="The Library in the Third Edition"><title>The Library in the Third Edition — click to open</title><rect x="20" y="270" width="250" height="90" rx="12" fill="#2a1020" stroke="#ff5a3c"/><text x="145" y="304" text-anchor="middle" fill="#fff" font-weight="800" font-size="17">The Library</text><text x="145" y="328" text-anchor="middle" fill="#cfd7f7" font-size="13">six companion treatises</text><text x="145" y="346" text-anchor="middle" fill="#9aa4cf" font-size="12">complete, word for word</text></a>
 <path d="M270 75 C 380 75 380 140 470 150" stroke="#9aa4cf" stroke-width="2" fill="none" marker-end="url(#ar)"/><path d="M270 195 L 470 180" stroke="#9aa4cf" stroke-width="2" fill="none" marker-end="url(#ar)"/><path d="M270 315 C 380 315 380 230 470 212" stroke="#9aa4cf" stroke-width="2" fill="none" marker-end="url(#ar)"/>
 <path d="M270 75 C 520 30 640 40 700 85" stroke="#9aa4cf" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/><path d="M270 315 C 520 370 640 350 700 300" stroke="#9aa4cf" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/><path d="M270 195 C 520 120 600 150 700 175" stroke="#9aa4cf" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
-<rect x="470" y="125" width="200" height="110" rx="14" fill="#06223a" stroke="#5fe3ff" stroke-width="2"/><text x="570" y="160" text-anchor="middle" fill="#5fe3ff" font-weight="900" font-size="18">index.html</text><text x="570" y="184" text-anchor="middle" fill="#fff" font-size="14">Third Edition</text><text x="570" y="206" text-anchor="middle" fill="#9aa4cf" font-size="12">kept whole, as designed</text>
-<rect x="700" y="80" width="280" height="230" rx="14" fill="#2a2208" stroke="#e8c36a" stroke-width="2"/><text x="840" y="116" text-anchor="middle" fill="#e8c36a" font-weight="900" font-size="18">atomic.html</text><text x="840" y="140" text-anchor="middle" fill="#fff" font-size="14">Atomic Edition</text>
+<a href="index.html" class="dg-link" aria-label="The Third Edition"><title>The Third Edition — click to open</title><rect x="470" y="125" width="200" height="110" rx="14" fill="#06223a" stroke="#5fe3ff" stroke-width="2"/><text x="570" y="160" text-anchor="middle" fill="#5fe3ff" font-weight="900" font-size="18">index.html</text><text x="570" y="184" text-anchor="middle" fill="#fff" font-size="14">Third Edition</text><text x="570" y="206" text-anchor="middle" fill="#9aa4cf" font-size="12">kept whole, as designed</text></a>
+<a href="atomic.html" class="dg-link" aria-label="The Atomic Edition"><title>The Atomic Edition — click to open</title><rect x="700" y="80" width="280" height="230" rx="14" fill="#2a2208" stroke="#e8c36a" stroke-width="2"/><text x="840" y="116" text-anchor="middle" fill="#e8c36a" font-weight="900" font-size="18">atomic.html</text><text x="840" y="140" text-anchor="middle" fill="#fff" font-size="14">Atomic Edition</text></a>
 <g fill="#e8c36a">
 <circle cx="740" cy="170" r="5"/><circle cx="760" cy="182" r="4" fill="#5fe3ff"/><circle cx="782" cy="166" r="6" fill="#9b7bff"/><circle cx="806" cy="178" r="4"/><circle cx="828" cy="170" r="5" fill="#ff5a3c"/><circle cx="852" cy="184" r="4" fill="#7fe0a8"/><circle cx="874" cy="168" r="5"/><circle cx="896" cy="180" r="4" fill="#5fe3ff"/><circle cx="918" cy="170" r="6" fill="#ff8fb1"/><circle cx="940" cy="182" r="4"/>
 <circle cx="750" cy="206" r="4" fill="#9b7bff"/><circle cx="774" cy="214" r="5"/><circle cx="798" cy="204" r="4" fill="#5fe3ff"/><circle cx="822" cy="216" r="5" fill="#ff5a3c"/><circle cx="846" cy="206" r="4"/><circle cx="870" cy="216" r="5" fill="#7fe0a8"/><circle cx="894" cy="206" r="4" fill="#9b7bff"/><circle cx="918" cy="216" r="5"/><circle cx="940" cy="206" r="4" fill="#5fe3ff"/></g>
 <text x="840" y="250" text-anchor="middle" fill="#cfd7f7" font-size="13">27,907 atoms · 941 parts · 22 Books</text><text x="840" y="270" text-anchor="middle" fill="#9aa4cf" font-size="12">rearrange · thread · drift · Loom · Studio</text><text x="840" y="290" text-anchor="middle" fill="#9aa4cf" font-size="12">1,138 figures</text>
 <path d="M670 160 L 698 160" stroke="#e8c36a" stroke-width="2.5" marker-end="url(#ag)"/><path d="M698 205 L 672 205" stroke="#e8c36a" stroke-width="2.5" marker-end="url(#ag)"/>
 <text x="570" y="258" text-anchor="middle" fill="#e8c36a" font-size="12" font-weight="700">⇄ links both ways</text>
-</g></svg></div>
+</g></svg><p class="dg-hint">Click any box to go straight there · ↩ <b>back to where you were</b> at the top of every page brings you back here · the 2026 codex box opens <a href="codex-2026.html">codex-2026.html</a>; the alternate codex is <a href="Index.html">Index.html</a>.</p></div>
 <div class="two">
 <div class="card"><h3>The Third Edition keeps the documents whole</h3><p>Each part of the work appears as it was designed: the codex in its paper sheets and colour codes, the Third Edition’s Books in the Drift style, each Library treatise in its own typography. You read it as a book: long and continuous, with the instruments embedded where the argument needs them. Use it to <b>read the work as written</b>, to cite it, and to see how each treatise looks in its own right.</p></div>
 <div class="card"><h3>The Atomic Edition takes them apart, losing nothing</h3><p>Every paragraph, heading, table, quotation and figure of all three sources becomes a separate atom that keeps its own styling. Atoms can be read in order, rearranged within a part, followed by a word or a colour across the whole work (Threads), wandered through by association (Dérive), gathered into your own text (the Loom), counted and compared (the Studio). Use it to <b>work with the text</b>: to study, trace, compare and compose.</p></div>
@@ -86,28 +96,28 @@ footer{margin-top:60px;color:var(--dim);font:14px system-ui,sans-serif}
 <p>The Atomic Edition has twenty-two Books. This is where each one sits in the Third Edition (<code>index.html</code>).</p>
 <table>
 <tr><th></th><th>Atomic Edition Book</th><th>In the Third Edition</th><th>Source</th></tr>
-<tr><td class="g">門</td><td>Book I · The Threshold</td><td rowspan="7">The Codex section (“The Codex ↓” in the chips bar): Books I–VI and the matter outside them, in the original 2026 layout</td><td rowspan="7">The 2026 codex (codex-2026.html), with the Spine, Schön and Stacey parts restored from Index.html</td></tr>
-<tr><td class="g">述</td><td>Book II · The Exposition</td></tr>
-<tr><td class="g">星</td><td>Book III · The Constellation</td></tr>
-<tr><td class="g">深</td><td>Book IV · The Deepenings</td></tr>
-<tr><td class="g">渡</td><td>Book V · The Crossings</td></tr>
-<tr><td class="g">證</td><td>Book VI · The Reckoning</td></tr>
-<tr><td class="g">附</td><td>Outside the Six Books</td></tr>
-<tr><td class="g">序</td><td>Third Edition · overview</td><td>The front of the page: the Edition’s cover, portal and navigator</td><td rowspan="8">The Third Edition (Flinn 2025 read into the web, with the Snowden treatises and Heartburst woven in)</td></tr>
-<tr><td class="g">線</td><td>VII · Powsels &amp; Thrums</td><td>Book VII</td></tr>
-<tr><td class="g">再</td><td>VIII · The Second Reading</td><td>Book VIII</td></tr>
-<tr><td class="g">漂</td><td>IX · The Drift Entered</td><td>Book IX</td></tr>
-<tr><td class="g">心</td><td>X · Heartburst in the Web</td><td>Book X</td></tr>
-<tr><td class="g">書</td><td>XI · The Library</td><td>Book XI (the shelf that opens the Library)</td></tr>
-<tr><td class="g">具</td><td>XII · The Workbench</td><td>Book XII</td></tr>
-<tr><td class="g">燃</td><td>XIII · Heartburst Ignition</td><td>Book XIII (December 2026, experimental)</td></tr>
-<tr><td class="g">結</td><td>Coda · Theses, Lexicon …</td><td>The Coda: theses, lexicon, atlas, concordance, certificate, apparatus</td></tr>
-<tr><td class="g">漂</td><td>Library · Entering the Drift</td><td rowspan="6">The Library, at the end of the page (it loads as you approach it; the ☰ CONTENTS rail lists every section of the treatise you are in)</td><td rowspan="6">The six companion treatises, complete</td></tr>
-<tr><td class="g">潮</td><td>Library · Humans Are Not Estuaries</td></tr>
-<tr><td class="g">針</td><td>Library · The Compass and the Loom</td></tr>
-<tr><td class="g">意</td><td>Library · Rough-Hew Them How We Will</td></tr>
-<tr><td class="g">心</td><td>Library · Heartburst</td></tr>
-<tr><td class="g">矩</td><td>Library · The Strait-Jacketed and the Baggy · Redux</td></tr>
+<tr><td class="g">門</td><td><a class="tb-link" href="index.html#codex/part-0">Book I · The Threshold <span>→</span></a></td><td rowspan="7">The Codex section (“The Codex ↓” in the chips bar): Books I–VI and the matter outside them, in the original 2026 layout</td><td rowspan="7">The 2026 codex (codex-2026.html), with the Spine, Schön and Stacey parts restored from Index.html</td></tr>
+<tr><td class="g">述</td><td><a class="tb-link" href="index.html#codex/part-1">Book II · The Exposition <span>→</span></a></td></tr>
+<tr><td class="g">星</td><td><a class="tb-link" href="index.html#codex/part-950">Book III · The Constellation <span>→</span></a></td></tr>
+<tr><td class="g">深</td><td><a class="tb-link" href="index.html#codex/part-980">Book IV · The Deepenings <span>→</span></a></td></tr>
+<tr><td class="g">渡</td><td><a class="tb-link" href="index.html#codex/part-1201">Book V · The Crossings <span>→</span></a></td></tr>
+<tr><td class="g">證</td><td><a class="tb-link" href="index.html#codex/part-1252">Book VI · The Reckoning <span>→</span></a></td></tr>
+<tr><td class="g">附</td><td><a class="tb-link" href="index.html#codex/part-spine">Outside the Six Books <span>→</span></a></td></tr>
+<tr><td class="g">序</td><td><a class="tb-link" href="index.html#ed/e0">Third Edition · overview <span>→</span></a></td><td>The front of the page: the Edition’s cover, portal and navigator</td><td rowspan="8">The Third Edition (Flinn 2025 read into the web, with the Snowden treatises and Heartburst woven in)</td></tr>
+<tr><td class="g">線</td><td><a class="tb-link" href="index.html#ed/dwb7">VII · Powsels &amp; Thrums <span>→</span></a></td><td>Book VII</td></tr>
+<tr><td class="g">再</td><td><a class="tb-link" href="index.html#ed/dwb8">VIII · The Second Reading <span>→</span></a></td><td>Book VIII</td></tr>
+<tr><td class="g">漂</td><td><a class="tb-link" href="index.html#ed/dwb9">IX · The Drift Entered <span>→</span></a></td><td>Book IX</td></tr>
+<tr><td class="g">心</td><td><a class="tb-link" href="index.html#ed/dwb10">X · Heartburst in the Web <span>→</span></a></td><td>Book X</td></tr>
+<tr><td class="g">書</td><td><a class="tb-link" href="index.html#ed/dwb11">XI · The Library <span>→</span></a></td><td>Book XI (the shelf that opens the Library)</td></tr>
+<tr><td class="g">具</td><td><a class="tb-link" href="index.html#ed/dwb12">XII · The Workbench <span>→</span></a></td><td>Book XII</td></tr>
+<tr><td class="g">燃</td><td><a class="tb-link" href="index.html#ed/dwb13">XIII · Heartburst Ignition <span>→</span></a></td><td>Book XIII (December 2026, experimental)</td></tr>
+<tr><td class="g">結</td><td><a class="tb-link" href="index.html#ed/theses">Coda · Theses, Lexicon … <span>→</span></a></td><td>The Coda: theses, lexicon, atlas, concordance, certificate, apparatus</td></tr>
+<tr><td class="g">漂</td><td><a class="tb-link" href="index.html#read/drift/">Library · Entering the Drift <span>→</span></a></td><td rowspan="6">The Library, at the end of the page (it loads as you approach it; the ☰ CONTENTS rail lists every section of the treatise you are in)</td><td rowspan="6">The six companion treatises, complete</td></tr>
+<tr><td class="g">潮</td><td><a class="tb-link" href="index.html#read/hane/">Library · Humans Are Not Estuaries <span>→</span></a></td></tr>
+<tr><td class="g">針</td><td><a class="tb-link" href="index.html#read/compass/">Library · The Compass and the Loom <span>→</span></a></td></tr>
+<tr><td class="g">意</td><td><a class="tb-link" href="index.html#read/roughhew/">Library · Rough-Hew Them How We Will <span>→</span></a></td></tr>
+<tr><td class="g">心</td><td><a class="tb-link" href="index.html#read/heartburst/">Library · Heartburst <span>→</span></a></td></tr>
+<tr><td class="g">矩</td><td><a class="tb-link" href="index.html#read/redux/">Library · The Strait-Jacketed and the Baggy · Redux <span>→</span></a></td></tr>
 </table>
 
 <h2><i>4</i>Moving between the editions</h2>
@@ -145,12 +155,12 @@ footer{margin-top:60px;color:var(--dim);font:14px system-ui,sans-serif}
 <h2><i>7</i>Which to open</h2>
 <table>
 <tr><th>If you want to…</th><th>open</th></tr>
-<tr><td>read the work as a book, in its designed pages</td><td><code>index.html</code></td></tr>
-<tr><td>read one of the six treatises with its contents beside it</td><td><code>index.html</code> · the Library</td></tr>
-<tr><td>see the codex exactly as it was published</td><td><code>codex-2026.html</code></td></tr>
-<tr><td>follow a word, a name or a colour through everything</td><td><code>atomic.html</code> · Threads or Studio → Concordance</td></tr>
-<tr><td>build your own sequence of passages and figures, with notes</td><td><code>atomic.html</code> · Loom</td></tr>
-<tr><td>hear the text read aloud, or track how much you have read</td><td><code>atomic.html</code> · Studio</td></tr>
+<tr><td>read the work as a book, in its designed pages</td><td><a class="tb-link" href="index.html"><code>index.html</code></a></td></tr>
+<tr><td>read one of the six treatises with its contents beside it</td><td><a class="tb-link" href="index.html"><code>index.html</code></a> · the Library</td></tr>
+<tr><td>see the codex exactly as it was published</td><td><a class="tb-link" href="codex-2026.html"><code>codex-2026.html</code></a></td></tr>
+<tr><td>follow a word, a name or a colour through everything</td><td><a class="tb-link" href="atomic.html"><code>atomic.html</code></a> · Threads or Studio → Concordance</td></tr>
+<tr><td>build your own sequence of passages and figures, with notes</td><td><a class="tb-link" href="atomic.html"><code>atomic.html</code></a> · Loom</td></tr>
+<tr><td>hear the text read aloud, or track how much you have read</td><td><a class="tb-link" href="atomic.html"><code>atomic.html</code></a> · Studio</td></tr>
 <tr><td>play with the instruments</td><td>either; the Atomic Edition has many more</td></tr>
 </table>
 
@@ -163,5 +173,9 @@ footer{margin-top:60px;color:var(--dim);font:14px system-ui,sans-serif}
 </ul>
 <footer>A Web of Relations · Kevin Flinn · edited, rewoven and expanded by Mark Downham · Principia Humanitatis · December 2026.</footer>
 </main>
+<script>
+(function(){ addEventListener('pagehide',function(){ try{ sessionStorage.setItem('uipLeft',JSON.stringify({f:'editions.html',y:scrollY,t:Date.now()})); }catch(e){} });
+ try{ var b=JSON.parse(sessionStorage.getItem('uipReturnTo')||'null'); if(b&&b.f==='editions.html'){ sessionStorage.removeItem('uipReturnTo'); addEventListener('load',function(){ setTimeout(function(){ scrollTo(0,b.y||0); },100); }); } }catch(e){} })();
+</script>
 </body>
 </html>
