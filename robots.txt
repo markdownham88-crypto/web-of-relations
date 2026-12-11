@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://markdownham88-crypto.github.io/web-of-relations/sitemap.xml
