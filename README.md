@@ -18,17 +18,17 @@ Two self-contained editions, `index.html` (the Third Edition, ~24 MB) and `atomi
   - XII · The Workbench
   - XIII · Heartburst Ignition (experimental: creativity as thermo-nuclear kenosis, six instruments and a bisociation engine)
 - **45 kinetic interactive figures.** Each one can be turned over for its explainer, demonstrated with “show me”, opened full-screen in a gallery that stays live, saved as an image, and played with sound. They include **The Living Web**, a map of the whole edition drawn from its own cross-references (440 parts, 1,679 threads).
-- **The Library**: *Entering the Drift*, *Humans Are Not Estuaries*, *The Compass and the Loom*, *Rough-Hew Them How We Will* and *Heartburst* are carried in full in the page with all their images and diagrams. Each is also stored as a byte-identical compressed original that opens in a live reader. A single search covers all five.
+- **The Library**: *Entering the Drift*, *Humans Are Not Estuaries*, *The Compass and the Loom*, *Rough-Hew Them How We Will* and *Heartburst* and *To the Strait-Jacketed, the Other Always Seems Baggy · Redux* are carried in full in the page with all their images and diagrams. Each is also stored as a byte-identical compressed original that opens in a live reader. A single search covers all six.
 - **A preservation certificate**, computed at build time, checks that every text unit of every source is present.
 
 `Index.html` is the earlier alternate file, kept under the Additive Covenant. Its unique content is now inside `index.html`.
 
 ## The Atomic Edition (`atomic.html`)
-Everything, in one file, taken back to its atoms: the whole 2026 codex (with the three parts restored from `Index.html`), the Third Edition's own Books (Overture, VII–XII, Coda, with the lexicon written out) and the five Library treatises in full (*Entering the Drift*, *Humans Are Not Estuaries*, *The Compass and the Loom*, *Rough-Hew Them How We Will*, *Heartburst*): **26,622 atoms in 874 parts and 21 Books** (Book XIII included). Every atom is carried word for word inside its own ancestors' tags, so each text keeps its own stylesheet, colour codes and layout; all images and the codex's 12 live instruments are kept and run.
+Everything, in one file, taken back to its atoms: the whole 2026 codex (with the three parts restored from `Index.html`), the Third Edition's own Books (Overture, VII–XII, Coda, with the lexicon written out) and the five Library treatises in full (*Entering the Drift*, *Humans Are Not Estuaries*, *The Compass and the Loom*, *Rough-Hew Them How We Will*, *Heartburst*): **27,907 atoms in 941 parts and 22 Books** (Book XIII and the Redux included). Every atom is carried word for word inside its own ancestors' tags, so each text keeps its own stylesheet, colour codes and layout; all images and the codex's 12 live instruments are kept and run.
 - **Easy to read**: ☰ Contents (every Book and part, searchable), Aa Reading (text size, line width, one continuous page or separate atoms, paper tone, line spacing, motion), previous/next part at the foot of every part, "continue where you stopped", and ↩ back after any jump.
 - **Every link lands**: cross-references, Library links, glossary terms and route links all resolve to their atom, even in parts not yet drawn, in other treatises, or in the codex.
 - **Eight views**: Cover (with the full reading guide), Flow, Constellation, Spectrum, Threads, Dérive, Loom (your own exportable arrangement) and Studio (concordance, compare, lexicon, highlights & notes, read aloud, progress, oracle, statistics).
-- **1,051 interactive figures**: 994 generated from the text of their own parts (eighteen kinds) and the 57 Third-Edition instruments in their own chambers; any figure can be inserted after any atom.
+- **1,138 interactive figures**: 1,081 generated from the text of their own parts (eighteen kinds) and the 57 Third-Edition instruments in their own chambers; any figure can be inserted after any atom.
 - The build refuses to finish if any text unit, id, inline style or image of any source is missing.
 
 ## In both editions (December 2026)
